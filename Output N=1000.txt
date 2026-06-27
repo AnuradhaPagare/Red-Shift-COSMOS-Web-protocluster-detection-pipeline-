@@ -1,0 +1,71 @@
+C:\Users\swapn\AppData\Local\Programs\Python\Python312\python.exe "D:\Prof. Tomo Sir Project\Protocluster High Redshift\Numerical Analysis\Red-Shift.py" 
+Filename: COSMOSWeb_mastercatalog_v1.fits
+photometry rows: 784016
+photo-z rows:    784016
+
+=== Scale info at z≈9 ===
+ kpc_comoving per arcmin: 2738.8
+ 1 cMpc corresponds to 0.365 arcmin (0.0061 deg)
+ R=2.5 cMpc aperture radius ≈ 0.913 arcmin
+ R=7.5 cMpc linking radius ≈ 2.738 arcmin
+
+✅ Centers in the z≈9 slice (z∈[8.90,9.10]): 320
+💾 Saved: protocluster_outputs_z9\sources_8.90_9.10.csv
+PDF-weighted densities (R=0.5 cMpc, centered ±0.5): 100%|██████████| 320/320 [02:01<00:00,  2.64it/s]
+PDF-weighted densities (R=1.0 cMpc, centered ±0.5): 100%|██████████| 320/320 [02:27<00:00,  2.17it/s]
+PDF-weighted densities (R=2.5 cMpc, centered ±0.5): 100%|██████████| 320/320 [06:31<00:00,  1.22s/it]
+PDF-weighted densities (R=5.0 cMpc, centered ±0.5): 100%|██████████| 320/320 [13:25<00:00,  2.52s/it]
+PDF-weighted densities (R=7.5 cMpc, centered ±0.5): 100%|██████████| 320/320 [30:37<00:00,  5.74s/it]
+🖼️  Saved protocluster_outputs_z9\delta_histograms.png
+🖼️  Saved protocluster_outputs_z9\delta_histograms.pdf
+
+=== δ summary per radius (centers in slice) ===
+ R=0.5 cMpc | N= 320 | median δ= 5.828 | mean δ= 7.032 | std= 2.975
+ R=1.0 cMpc | N= 318 | median δ= 1.677 | mean δ= 1.907 | std= 1.321
+ R=2.5 cMpc | N= 314 | median δ= 0.344 | mean δ= 0.402 | std= 0.545
+ R=5.0 cMpc | N= 314 | median δ= 0.118 | mean δ= 0.117 | std= 0.289
+ R=7.5 cMpc | N= 307 | median δ= 0.039 | mean δ= 0.050 | std= 0.194
+PDF-weighted densities (R=2.5 cMpc, centered ±0.5): 100%|██████████| 320/320 [09:54<00:00,  1.86s/it]
+
+📈 95th percentile δ threshold (R=2.5 cMpc, centers in z∈[8.9,9.1]) = 1.375
+🌌 preliminary cores above cuts: 13
+🌌 core candidates at z≈9 (merged): 10
+
+💾 Saved: protocluster_outputs_z9\cores.csv
+💾 Saved: protocluster_outputs_z9\members.csv
+
+=== Top protocluster core candidates (sorted by σ, then δ) ===
+ COSMOSWeb_PCz9-1 RA= 150.09885  Dec=  2.27111  z=8.925  δ=2.546  σ=5.06  N50=24  width[cMpc]≈(14.4×14.1)
+ COSMOSWeb_PCz9-2 RA= 150.20909  Dec=  2.34390  z=8.943  δ=2.302  σ=4.31  N50=35  width[cMpc]≈(14.4×13.7)
+ COSMOSWeb_PCz9-3 RA= 150.15710  Dec=  2.46486  z=9.035  δ=2.125  σ=4.04  N50=27  width[cMpc]≈(14.1×14.6)
+ COSMOSWeb_PCz9-4 RA= 149.90063  Dec=  2.18788  z=8.938  δ=1.960  σ=3.80  N50=25  width[cMpc]≈(14.4×14.1)
+ COSMOSWeb_PCz9-5 RA= 150.21660  Dec=  2.52070  z=9.074  δ=1.936  σ=3.52  N50=20  width[cMpc]≈(14.3×14.5)
+ COSMOSWeb_PCz9-6 RA= 149.71279  Dec=  2.09986  z=9.075  δ=1.673  σ=3.25  N50=14  width[cMpc]≈( 9.3×13.3)
+ COSMOSWeb_PCz9-7 RA= 150.01883  Dec=  2.28817  z=9.099  δ=1.701  σ=3.24  N50=23  width[cMpc]≈(14.0×13.8)
+ COSMOSWeb_PCz9-8 RA= 149.73180  Dec=  1.98430  z=9.065  δ=1.763  σ=3.22  N50=16  width[cMpc]≈(14.4×13.0)
+ COSMOSWeb_PCz9-9 RA= 150.45851  Dec=  2.27909  z=9.028  δ=1.627  σ=3.19  N50=30  width[cMpc]≈(12.3×13.9)
+ COSMOSWeb_PCz9-10 RA= 150.31672  Dec=  2.54661  z=8.932  δ=1.539  σ=3.01  N50=15  width[cMpc]≈(13.6× 8.2)
+🖼️  Saved protocluster_outputs_z9\field_map.png
+🖼️  Saved protocluster_outputs_z9\field_map.pdf
+🖼️  Saved protocluster_outputs_z9\core_696863_pdfs.png
+🖼️  Saved protocluster_outputs_z9\core_696863_pdfs.pdf
+🖼️  Saved protocluster_outputs_z9\core_687192_pdfs.png
+🖼️  Saved protocluster_outputs_z9\core_687192_pdfs.pdf
+🖼️  Saved protocluster_outputs_z9\core_493925_pdfs.png
+🖼️  Saved protocluster_outputs_z9\core_493925_pdfs.pdf
+🖼️  Saved protocluster_outputs_z9\core_52310_pdfs.png
+🖼️  Saved protocluster_outputs_z9\core_52310_pdfs.pdf
+🖼️  Saved protocluster_outputs_z9\core_481404_pdfs.png
+🖼️  Saved protocluster_outputs_z9\core_481404_pdfs.pdf
+🖼️  Saved protocluster_outputs_z9\core_225995_pdfs.png
+🖼️  Saved protocluster_outputs_z9\core_225995_pdfs.pdf
+🖼️  Saved protocluster_outputs_z9\core_626043_pdfs.png
+🖼️  Saved protocluster_outputs_z9\core_626043_pdfs.pdf
+🖼️  Saved protocluster_outputs_z9\core_219642_pdfs.png
+🖼️  Saved protocluster_outputs_z9\core_219642_pdfs.pdf
+🖼️  Saved protocluster_outputs_z9\core_783542_pdfs.png
+🖼️  Saved protocluster_outputs_z9\core_783542_pdfs.pdf
+🖼️  Saved protocluster_outputs_z9\core_500049_pdfs.png
+🖼️  Saved protocluster_outputs_z9\core_500049_pdfs.pdf
+
+Process finished with exit code 0
